@@ -1,0 +1,6 @@
+Manifest.toml
+*.png
+*.pdf
+examples/plots/
+examples_tso_interconection/plots/
+.DS_Store
